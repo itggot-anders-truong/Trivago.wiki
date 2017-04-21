@@ -11,22 +11,22 @@ ____________________
 
 
 ### Header
-*bakgrund: vit
-*headertext: svart
+* bakgrund: vit
+* headertext: svart
 
 
 
 ### Nav
-*Bakgrund: Svart
-*text: vit
-*motsats färg på den öppna sidan
-*sidor: Flyg, hotell, info (main)
+* Bakgrund: Svart
+* text: vit
+* motsats färg på den öppna sidan
+* sidor: Flyg, hotell, info (main)
 
 ### Bilder
-*Photoshoppat lite info på bilderna. 
-*Beskärad till samma storlek
+* Photoshoppat lite info på bilderna. 
+* Beskärad till samma storlek
 
 ### Footer:
-*Copyright text
-*Text: Grått
-*Bakgrund: Svart
+* Copyright text
+* Text: Grått
+* Bakgrund: Svart
