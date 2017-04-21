@@ -30,3 +30,6 @@ ____________________
 * Copyright text
 * Text: Grått
 * Bakgrund: Svart
+
+
+Sidorna är en div som visar eller göms beroende på vilken sida är inklickad på navigatorn
