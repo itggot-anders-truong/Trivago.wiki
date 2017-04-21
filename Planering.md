@@ -1,6 +1,10 @@
 ### Färgtema: Svart
 ### Bakgrundsfärg: Svart
 ### Textfärg: Vit (grått)
+
+### Platformar:
+* Iphone 6
+* Laptop
 ____________________
 ## Sidans struktur: 
 * Header
