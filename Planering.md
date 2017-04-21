@@ -1,5 +1,3 @@
-# Planering
-
 ### Färgtema: Svart
 ### Bakgrundsfärg: Svart
 ### Textfärg: Vit (grått)
