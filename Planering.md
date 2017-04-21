@@ -1,1 +1,32 @@
-Trivago är en företag som erbjuder resor till månen. Ja, de tröttnade på att erbjuda hotell så de bytte till månresor.
+# Planering
+## Sidans struktur: 
+* Header
+* Nav
+* Bilder
+* Footer
+____________________
+### Färgtema: Svart
+### Bakgrundsfärg: Svart
+### Textfärg: Vit (grått)
+
+
+### Header
+*bakgrund: vit
+*headertext: svart
+
+
+
+### Nav
+*Bakgrund: Svart
+*text: vit
+*motsats färg på den öppna sidan
+*sidor: Flyg, hotell, info (main)
+
+### Bilder
+*Photoshoppat lite info på bilderna. 
+*Beskärad till samma storlek
+
+### Footer:
+*Copyright text
+*Text: Grått
+*Bakgrund: Svart
