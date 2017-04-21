@@ -31,5 +31,17 @@ ____________________
 * Text: Grått
 * Bakgrund: Svart
 
+_________________________________
+## Sidor
+
+### Flyg
+Sök på flyg efter tid, datum
+
+### Hotell
+Sök på hotell, incheckning, utcheckning
+
+### Info
+Bilder och bilder
+
 
 Sidorna är en div som visar eller göms beroende på vilken sida är inklickad på navigatorn
