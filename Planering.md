@@ -1,9 +1,9 @@
 # Planering
-____________________
+
 ### Färgtema: Svart
 ### Bakgrundsfärg: Svart
 ### Textfärg: Vit (grått)
-
+____________________
 ## Sidans struktur: 
 * Header
 * Nav
