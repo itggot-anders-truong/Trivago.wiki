@@ -1,14 +1,14 @@
 # Planering
-## Sidans struktur: 
-* Header
-* Nav
-* Bilder
-* Footer
 ____________________
 ### Färgtema: Svart
 ### Bakgrundsfärg: Svart
 ### Textfärg: Vit (grått)
 
+## Sidans struktur: 
+* Header
+* Nav
+* Bilder
+* Footer
 
 ### Header
 * bakgrund: vit
