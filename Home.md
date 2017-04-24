@@ -1,1 +1,1 @@
-Trivago är ett företag som erbjuder resor till månen. Ja, de tröttnade på att erbjuda hotell så de bytte till resor till månen.
+Trivago är ett företag som erbjuder resor till månen. Ja, de tröttnade på att erbjuda hotell så de bytte till månresor.
