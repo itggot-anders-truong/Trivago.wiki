@@ -35,7 +35,7 @@ ____________________
 
 ### Footer:
 * Copyright text
-* Text: Grått
+* Text: Grått (svart med mindre opacitet)
 * Bakgrund: Svart
 * Höjd: 66px
 
