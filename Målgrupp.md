@@ -1,1 +1,1 @@
-asdf
+Månresorna riktar sig främst åt familjer.
