@@ -1,3 +1,2 @@
-Månresorna riktar sig främst åt familjer. 
-
-Företagets mål är att locka kunder och erbjuda något nytt (fast månen är bara helt mörkt och inget speciellt). 
+Månresorna riktar sig främst åt alla som vill uppleva något nytt. Det är vad vi erbjuder. Hemsidans mål är att vara så lockande som möjligt åt att få kunder att lura dem att månresor är mycket spännande fastän månen är bara ett mörkt område och vi ska låta dem kvävas till döds.
+Månresor kommer att vara mycket billigt. Då ser användare som en möjlighet att kunna åka till månen. Det blir då en problematisk situation eftersom företaget vill också ha en vinst över att erbjuda månresor. Det kan fixas genom att köpa defekta billiga utrustningar. I terms of service när man köper månresor kan företaget skriva att de inte har något med dödsolyckor att göra samt ta deras dödsförsäkring och kunder accepterar det för ingen läser terms of service ändå.
