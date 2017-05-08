@@ -24,7 +24,7 @@ ____________________
 * Bakgrund: Svart
 * text: grå
 * Höjd: 100px
-* motsats textfärg på den öppna sidan
+* Svart textfärg på den öppna sidan
 * sidor: Flyg, hotell, info (main)
 
 
