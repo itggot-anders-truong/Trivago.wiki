@@ -23,7 +23,8 @@ ____________________
 ### Nav
 * Bakgrund: Svart
 * text: vit
-* motsats färg på den öppna sidan
+* Höjd: 100px
+* motsats textfärg på den öppna sidan
 * sidor: Flyg, hotell, info (main)
 
 
