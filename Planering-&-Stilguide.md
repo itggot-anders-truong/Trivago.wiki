@@ -25,12 +25,12 @@ ____________________
 * text: grå
 * Höjd: 100px
 * Svart textfärg på den öppna sidan
-* sidor: Flyg, hotell, info (main)
+* sidor: Top, Boka och eventuella nya sidor som kommer upp
 
 
 ### Bilder
 * Photoshoppat lite info på bilderna. 
-* Beskärad till samma storlek
+* Beskärad till samma storlek (790x526)
 
 
 
