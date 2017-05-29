@@ -1,6 +1,7 @@
 ### Färgtema: Svart
 ### Bakgrundsfärg: Svart
-### Textfärg: Vit (grått)
+### Textstil: Comic Sans MS
+### Textfärg: Vit
 
 ### Platformar:
 * Iphone 6
