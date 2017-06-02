@@ -4,8 +4,8 @@
 ### Textfärg: Vit
 
 ### Platformar:
-* Iphone 6 Protrait
-* Ipad Protrait & Landscape
+* Iphone 6 Portrait
+* Ipad Portrait & Landscape
 * Laptop
 ____________________
 ## Sidans struktur: 
