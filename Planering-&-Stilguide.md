@@ -5,7 +5,6 @@
 
 ### Platformar:
 * Iphone 6
-* Iphone 6 - Landscape
 * Laptop
 ____________________
 ## Sidans struktur: 
